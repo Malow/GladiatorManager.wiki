@@ -1,1 +1,10 @@
-API:
+Base URL: http://malow.mooo.com:7000  
+Type: HTTP-JSON
+
+### Login - POST /login   
+Request-parameters  
+* string email  
+* string password  
+
+Response-parameters  
+* bool result  
