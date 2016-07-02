@@ -8,3 +8,15 @@ Request-parameters
 
 Response-parameters  
 * bool result  
+* string authToken
+
+
+### Register - POST /register
+Request-parameters  
+* string email  
+* string username
+* string password  
+
+Response-parameters  
+* bool result  
+* string authToken
