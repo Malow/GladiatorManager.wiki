@@ -28,3 +28,14 @@ Request-parameters
 
 Response-parameters  
 * bool result  
+
+
+### ResetPassword - POST /resetpw
+Request-parameters  
+* string email  
+* string password  
+* string pwResetToken  
+
+Response-parameters  
+* bool result  
+* string authToken
