@@ -20,3 +20,11 @@ Request-parameters
 Response-parameters  
 * bool result  
 * string authToken
+
+
+### SendPasswordResetToken- POST /sendpwresettoken
+Request-parameters  
+* string email  
+
+Response-parameters  
+* bool result  
