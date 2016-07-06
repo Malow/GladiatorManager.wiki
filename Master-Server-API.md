@@ -9,7 +9,7 @@ Type: HTTP-JSON
 
 -
 
-* **[Character Requests](https://github.com/Malow/GladiatorManager/wiki/Character-Requests)**
- + GetCharacters  
+* **[Mercenary Requests](https://github.com/Malow/GladiatorManager/wiki/Mercenary-Requests)**
+ + GetMercenaries  
 
 -
