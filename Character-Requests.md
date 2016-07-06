@@ -3,7 +3,7 @@ Request-parameters
 * string email  
 * string authToken  
 
-``
+`{"email":"test@test.com","authToken":"BBHUOUQWIUE9690QGIUWE"}`
 
 Response-parameters  
 * bool result  
