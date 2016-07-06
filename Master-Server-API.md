@@ -1,7 +1,7 @@
 Base URL: http://malow.mooo.com:7000  
 Type: HTTP-JSON
 
-###[Account-related requests  ](https://github.com/Malow/GladiatorManager/wiki/Account-Requests)
+###[Account Requests  ](https://github.com/Malow/GladiatorManager/wiki/Account-Requests)
 Login  
 Register  
 SendPasswordResetToken  
