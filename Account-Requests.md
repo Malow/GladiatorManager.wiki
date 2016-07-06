@@ -41,7 +41,7 @@ Request-parameters
 * string email  
 * string password  
 * string pwResetToken  
-# 
+
 `{"email":"test@test.com","password":"test","pwResetToken":"GQEWIUUIG709g709h8ui"}`
 
 Response-parameters  
