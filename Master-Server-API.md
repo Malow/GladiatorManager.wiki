@@ -6,6 +6,7 @@ Type: HTTP-JSON
  + Register  
  + SendPasswordResetToken  
  + ResetPassword  
+ + SetTeamName
 
 -
 
