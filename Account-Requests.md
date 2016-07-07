@@ -45,3 +45,15 @@
 `{"result":true,"authToken":"IUUIG709g709h8ui"}`
 
 -
+
+* **SetTeamName - POST /setteamname**
+ + Request-parameters
+   + string email
+    + string authToken
+    + string teamName  
+`{"email":"test@test.com","authToken":"IUUIG709g709h8ui","teamName":"Team Awesome"}`
+ + Response-parameters
+   + bool result
+`{"result":true}`
+
+-
