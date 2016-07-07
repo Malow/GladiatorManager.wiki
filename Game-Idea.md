@@ -36,4 +36,4 @@ How fights work:
 
 There will be an initiative order which determines which characters turn it is. Initiative is also a resource representing time. At the start of each characters turn they will gain a certain amount of initiative based on their stats, abilities and items. For example moving 1 square costs 1 initiative, swinging a 1-handed sword costs 3 initiative, swinging a 2-handed sword costs 5 initiative, casting a healing touch spell costs 8 initiative. You can save initiative between turns, but only by a max amount. On a characters turn he can move, make an attack, use an action, use an ability or cast a spell. All of these will be affected by his stats and items. If he moves away from an enemy character without using withdraw action that is within melee range of him he will take an attack of opportunity from him. Once a character reaches 0 hit points it will be unconscious. Once either side's entire team is unconscious the fight is ended.
 
-
+Free 2 play with ads, pay once or monthly to get rid of adds and unlock features like advanced Mercenary customizer where you get access to more cosmetic shit.
