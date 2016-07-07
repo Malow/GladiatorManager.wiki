@@ -1,6 +1,6 @@
 Persistent non-real-time MMO manager game where you're the manager of a team of mercenaries set in a fantasy/medieval world. These mercenaries you use for 2 things, fighting other teams (often controlled by other players) in an arena, fighting monsters in an arena, or going on adventures, quests which various randomly generated NPCs in town wants to get done.
 
-Once logged in for the first time you get to pick 5 out of 10 possible randomly created mercenaries for you initial team, choose team name and team colors and emblems. Once this is done your team is placed in a league and division automatically. You will play 2-3 league matches each week (Sunday, Tuesday, Thursday) and you will play twice against each player in your division per seasons (meaning each season is a couple of weeks). At the end of a season the top players will advance to higher divisions, the bottom players will drop down into lower divisions. League matches is the main focus of the game, and mainly how you tell the rank of players. Higher divisions gives increased revenue.
+Once logged in for the first time you get to pick 5 out of 10 possible randomly created mercenaries for you initial team, choose team name and team colors and emblems. Once this is done your team is placed in a league and division automatically. You will play 3 league matches each week (Sunday, Tuesday, Thursday) and you will play twice against each player in your division per seasons (meaning each season is a month with 8 teams per division (4.7 weeks)). At the end of a season the top player will advance to a higher division, the bottom 2 players will drop down into 2 different lower divisions. League matches is the main focus of the game, and mainly how you tell the rank of players. Higher divisions gives increased revenue. 
 
 The next thing for you to do is create your default-tactic, which means assign classes to your mercenaries and give them some basic starting weapons and armor that you will receive. Then you also want to give them general orders on how to fight like "Go offensive", "focus their tank". 
 
@@ -17,6 +17,10 @@ Go to the blacksmith/armorer in town to buy better gear for your mercenaries, on
 Visit the auction house where you can buy gear and mercenaries from other teams.
 
 Level up your mercenaries, they get XP from fights and adventures, and once leveled up you can give them a boost in training a stat or give them an ability.
+
+If you want to play more fights you can challenge other players to fights, join tournament / cups, or just find a random skirmish in the arena against another player or monster. These will be low in rewards and will mostly be played for fun in order to balance income/xp gain so that it's not so much the players who plays the most that are the best.
+
+You can also play coop matches, join coop leagues, do coop adventures etc. In this mode you fight together with a couple of friends, combining your teams, either by creating bigger teams for bigger fights, or by picking a couple of players each for the combined team.
 
 Other things you should know:
 
