@@ -1,7 +1,7 @@
 * **GetMercenaries - POST /getmercenaries**
- + Request-parameters
-   + string email
-    + string authToken    
++ Request-parameters
+  + string email
+  + string authToken    
 ```json 
 {
   "email": "test@test.com",
