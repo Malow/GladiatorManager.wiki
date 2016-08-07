@@ -12,7 +12,7 @@ The next thing to do is for you to check your weekly available adventures. These
 
 At this point you're all set, other things you can do:
 
-Go to the blacksmith/armorer in town to buy better gear for your mercenaries, once you've given gear to mercenaries its locked to that mercenary (think fitting the armor / weapons to the guy so it doesn't fit on others). 
+Go to the blacksmith/armorer in town to buy better gear for your mercenaries, once you've given gear to mercenaries its locked to that mercenary (think fitting the armor / weapons to the guy so it doesn't fit on others). Or keep non-magical weapons Bind on Nothing. Magic items can be either BoP, binds the magical properties to the wearer, or have a duration that makes the magical properties run out. This way gear is cycled and not forever to avoid gear inflation.
 
 Visit the auction house where you can buy gear and mercenaries from other teams.
 
