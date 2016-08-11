@@ -12,5 +12,6 @@ Type: HTTP-JSON
 
 * **[Mercenary Requests](https://github.com/Malow/GladiatorManager/wiki/Mercenary-Requests)**
  + GetMercenaries  
+ + ChooseInitialMercenaries  
 
 -
