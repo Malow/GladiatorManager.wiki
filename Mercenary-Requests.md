@@ -43,4 +43,25 @@
 }
 ```
 
+* **ChooseInitialMercenaries - POST /chooseinitialmercenaries**
++ Request-parameters
+  + string email
+  + string authToken 
+  + int[] mercenariesIds   
+```json 
+{
+  "email": "test@test.com",
+  "authToken": "BBHUOUQWIUE9690QGIUWE",
+  "mercenariesIds":[3,4,5,6,7]
+}
+```
+ + Response-parameters
+   + bool result
+```json
+{
+  "result": true
+}
+```
+
+-
 -
